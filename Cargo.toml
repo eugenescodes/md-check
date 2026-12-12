@@ -9,7 +9,7 @@ pulldown-cmark = "0.13.4"
 reqwest = { version = "0.13.4", default-features = false, features = ["rustls"] }
 tokio = { version = "1.52.3", features = ["rt-multi-thread", "macros", "time"] }
 url = "2.5.8"
-walkdir = "2.5.0"
+walkdir = "3.0.0"
 futures = "0.3.32"
 anyhow = "1.0.102"
 colored = "3.1.1"
